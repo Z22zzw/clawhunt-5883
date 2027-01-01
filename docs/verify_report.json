@@ -1,0 +1,74 @@
+Blender 4.2.0 (hash a51f293548ad built 2024-07-16 06:27:02)
+Read blend: "/home/hatch/workspace/clawhunt-5883/scene/gardeners_ladder.blend"
+{
+  "file": "/home/hatch/workspace/clawhunt-5883/scene/gardeners_ladder.blend",
+  "objects": 130,
+  "checks": [
+    {
+      "check": "frame_range_240_at_24fps",
+      "pass": true,
+      "detail": "1-240 @ 24fps"
+    },
+    {
+      "check": "camera_set",
+      "pass": true,
+      "detail": "Camera"
+    },
+    {
+      "check": "sun_light",
+      "pass": true,
+      "detail": "Sun object present"
+    },
+    {
+      "check": "no_external_textures",
+      "pass": true,
+      "detail": "external images: []"
+    },
+    {
+      "check": "required_objects",
+      "pass": true,
+      "detail": "missing: []"
+    },
+    {
+      "check": "ladder_rungs>=7",
+      "pass": true,
+      "detail": "7 rungs"
+    },
+    {
+      "check": "hands_grip_rungs_all_frames",
+      "pass": true,
+      "detail": "max hand-to-rung distance 0.028 m over sampled frames"
+    },
+    {
+      "check": "gardeners_at_ladder_ends",
+      "pass": true,
+      "detail": "gardener separation 3.88 m at f60"
+    },
+    {
+      "check": "ladder_turns_corner",
+      "pass": true,
+      "detail": "ladder yaw f30=-0 f90=6 f126=49 f240=87 deg"
+    },
+    {
+      "check": "pot_knocked_over",
+      "pass": true,
+      "detail": "pot tilt f120=0deg f200=79deg, z 0.75->0.32"
+    },
+    {
+      "check": "ladder_tilts_in_panic",
+      "pass": true,
+      "detail": "max ladder roll f126-190 = 23.0 deg"
+    },
+    {
+      "check": "panic_expressions",
+      "pass": true,
+      "detail": "mouth scale-z calm=0.57/0.57 panic=1.74/1.74, eye scale 1.00->1.38"
+    },
+    {
+      "check": "panic_crouch",
+      "pass": true,
+      "detail": "GardenerB torso z calm=1.06 panic=0.81"
+    }
+  ],
+  "all_pass": true
+}
